@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#09090d">
+  <meta name="description" content="Jebickson Samuel’s full-stack development portfolio. Explore eight projects in web applications, real-time services and cloud infrastructure.">
+  <title>Jebickson Samuel · Developer Lab</title>
+  <link rel="icon" href="assets/brand.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="hero.css"><link rel="stylesheet" href="robot.css">
+  <link rel="stylesheet" href="work.css">
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#work">Skip to projects</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="signature" href="#top" aria-label="Jebickson Samuel home"><img src="assets/brand.svg" width="38" height="38" alt=""><span>Jebickson<b>.</b></span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-links">Menu</button>
+      <nav id="site-links" aria-label="Main navigation">
+        <a href="#work">Projects</a><a href="#profile">Profile</a><a href="assets/resume.pdf">Résumé</a>
+        <a class="contact-link" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="arrival-sequence">
+      <div class="arrival-stage">
+        <section class="chain-hero" id="home" aria-labelledby="chain-hero-title">
+    <div class="chain-hero__grid">
+      <div class="chain-hero__intro">
+        <p class="chain-hero__occupation"><span aria-hidden="true"></span> Full-stack developer</p>
+        <h1 id="chain-hero-title">Jebickson<br><span>Samuel</span><i aria-hidden="true">.</i></h1>
+        <p class="chain-hero__summary">I build web applications, real-time services, and cloud infrastructure.</p>
+        <div class="chain-hero__links"><a class="chain-hero__primary" href="#work">Explore my work</a><a class="chain-hero__secondary" href="#contact">Get in touch</a></div>
+      </div>
+      <figure class="chain-hero__visual">
+        <div class="chain-hero__image">
+          <img width="1254" height="1254" src="assets/hero-portrait.webp" fetchpriority="high" alt="Jebickson Samuel in his blue blazer, framed by a luminous glass sculpture.">
+        </div>
+        <span class="chain-hero__corner chain-hero__corner--lt" aria-hidden="true"></span>
+        <span class="chain-hero__corner chain-hero__corner--rb" aria-hidden="true"></span>
+      </figure>
+    </div>
+    <div class="chain-hero__footer"><a href="#robot">Scroll to explore</a><span>Web applications</span><span>Real-time services</span><span>Cloud infrastructure</span></div>
+  </section>
+        <section class="robot-scene" aria-label="Developer Lab robot">
+          <div class="robot-light" aria-hidden="true"></div>
+          <div class="robot-display" role="img" aria-label="A metallic robot helmet with luminous eyes turns to face the viewer.">
+            <canvas aria-hidden="true"></canvas>
+          </div>
+          <div class="robot-caption"><span>Jebickson / Developer Lab</span><a href="#work">Explore projects</a></div>
+        </section>
+      </div>
+      <span id="robot" aria-hidden="true"></span>
+    </div>
+    <section id="work" class="chain-work" aria-labelledby="cw-heading">
+    <div class="cw-header"><h2 id="cw-heading">Selected projects</h2>
+    <nav class="cw-index" aria-label="Project index"><a href="#work-signalist" aria-label="Project 01, Signalist" title="Signalist">01</a><a href="#work-cloudnotes" aria-label="Project 02, CloudNotes" title="CloudNotes">02</a><a href="#work-sportz" aria-label="Project 03, Sportz WebSocket" title="Sportz WebSocket">03</a><a href="#work-pdf-qa" aria-label="Project 04, PDF Question Answering" title="PDF Question Answering">04</a><a href="#work-local-ai" aria-label="Project 05, Jebickson AI" title="Jebickson AI">05</a><a href="#work-portfolio" aria-label="Project 06, Developer Portfolio" title="Developer Portfolio">06</a><a href="#work-portfolio-two" aria-label="Project 07, Portfolio II" title="Portfolio II">07</a><a href="#work-pixel-portfolio" aria-label="Project 08, Jebpixel Portfolio" title="Jebpixel Portfolio">08</a></nav></div>
+    <article class="cw-row" id="work-signalist" aria-labelledby="title-signalist">
+    <div class="cw-intro"><div class="cw-meta"><span>01</span> Market data</div>
+      <h3 id="title-signalist">Signalist</h3><div class="cw-preview"><img src="assets/signalist.png" alt="Signalist interface" loading="lazy" decoding="async"></div></div>
+    <div class="cw-info"><p>A stock market application with price tracking, watchlists, alerts, and AI-powered market summaries.</p>
+      <ul aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>MongoDB</li><li>Inngest</li></ul>
+      <details><summary>Project details</summary><p>Signalist combines interactive market charts, company insights, and personal watchlists. Better Auth handles authentication, while Inngest coordinates background workflows for notifications and market digests.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://signalist-stock-app-jebisam12-3803s-projects.vercel.app">Live project</a><a class="cw-action" href="https://github.com/jebickson/signalist_stock_app">Source code</a></div>
+    </div></article><article class="cw-row" id="work-cloudnotes" aria-labelledby="title-cloudnotes">
+    <div class="cw-intro"><div class="cw-meta"><span>02</span> Cloud infrastructure</div>
+      <h3 id="title-cloudnotes">CloudNotes</h3><div class="cw-preview"><img src="assets/notes.png" alt="CloudNotes interface" loading="lazy" decoding="async"></div></div>
+    <div class="cw-info"><p>A serverless notes app with a Python REST API and an AWS-managed data layer.</p>
+      <ul aria-label="Technologies"><li>Python</li><li>AWS Lambda</li><li>API Gateway</li><li>DynamoDB</li></ul>
+      <details><summary>Project details</summary><p>CloudNotes supports creating, reading, updating, and deleting notes. The API runs on AWS Lambda behind API Gateway, persists notes in DynamoDB, and uses AWS SAM for repeatable infrastructure deployments. The frontend is hosted on Vercel.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://cloudnotes-ivory.vercel.app/">Live project</a><a class="cw-action" href="https://github.com/jebickson/CloudNotes-sam">Source code</a></div>
+    </div></article><article class="cw-row" id="work-sportz" aria-labelledby="title-sportz">
+    <div class="cw-intro"><div class="cw-meta"><span>03</span> Real-time services</div>
+      <h3 id="title-sportz">Sportz WebSocket</h3><div class="cw-preview"><div class="cw-socket" aria-hidden="true"><b>WebSocket</b><div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>Match commentary</span></div></div></div>
+    <div class="cw-info"><p>A real-time backend for live match commentary and score updates.</p>
+      <ul aria-label="Technologies"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>WebSocket</li><li>Drizzle</li><li>Zod</li></ul>
+      <details><summary>Project details</summary><p>Sportz broadcasts match commentary and score updates to subscribed clients. The backend includes connection heartbeats, backpressure protection, rate limiting, and validation with Zod, backed by PostgreSQL and Drizzle.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://github.com/jebickson/Sportz-WebSocket">Source code</a></div>
+    </div></article><article class="cw-row" id="work-pdf-qa" aria-labelledby="title-pdf-qa">
+    <div class="cw-intro"><div class="cw-meta"><span>04</span> Document retrieval</div>
+      <h3 id="title-pdf-qa">PDF Question Answering</h3><div class="cw-preview"><div class="cw-paper" aria-hidden="true"><span>PDF</span><strong>“ ”</strong></div></div></div>
+    <div class="cw-info"><p>A document-based chatbot that answers questions using uploaded PDFs.</p>
+      <ul aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Next.js</li><li>React</li><li>TypeScript</li><li>PDF Parsing</li></ul>
+      <details><summary>Project details</summary><p>Developed a document-based chatbot using Python and FastAPI to process PDF files and answer user queries. Text extraction, chunking, and keyword-based retrieval identify relevant document passages with citations. A responsive React interface supports multiple PDF uploads, interactive queries, and light/dark themes.</p></details>
+      
+    </div></article><article class="cw-row" id="work-local-ai" aria-labelledby="title-local-ai">
+    <div class="cw-intro"><div class="cw-meta"><span>05</span> Local language models</div>
+      <h3 id="title-local-ai">Jebickson AI</h3><div class="cw-preview"><img src="assets/jebicksonai.png" alt="Jebickson AI interface" loading="lazy" decoding="async"></div></div>
+    <div class="cw-info"><p>An AI application designed to run language models locally without depending entirely on paid cloud AI APIs.</p>
+      <ul aria-label="Technologies"><li>Python</li><li>Artificial Intelligence</li><li>Local LLM</li></ul>
+      <details><summary>Project details</summary><p>Local AI is an artificial intelligence project focused on exploring and running AI models locally. It demonstrates local AI development and the integration of language models into practical applications.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://jebicksonai.vercel.app/">Live project</a><a class="cw-action" href="https://github.com/jebickson/jebicksonlocalai">Source code</a></div>
+    </div></article><article class="cw-row" id="work-portfolio" aria-labelledby="title-portfolio">
+    <div class="cw-intro"><div class="cw-meta"><span>06</span> Web development</div>
+      <h3 id="title-portfolio">Developer Portfolio</h3><div class="cw-preview"><img src="assets/jebicksonsamuelportfolio.png" alt="Developer Portfolio interface" loading="lazy" decoding="async"></div></div>
+    <div class="cw-info"><p>A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.</p>
+      <ul aria-label="Technologies"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Responsive Design</li><li>Vercel</li></ul>
+      <details><summary>Project details</summary><p>Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://jebicksonai.vercel.app/">Live project</a><a class="cw-action" href="https://github.com/jebickson/jebicksonsamuelportfolio">Source code</a></div>
+    </div></article><article class="cw-row" id="work-portfolio-two" aria-labelledby="title-portfolio-two">
+    <div class="cw-intro"><div class="cw-meta"><span>07</span> Web development</div>
+      <h3 id="title-portfolio-two">Portfolio II</h3><div class="cw-preview"><img src="assets/jebicksonss.png" alt="Portfolio II interface" loading="lazy" decoding="async"></div></div>
+    <div class="cw-info"><p>A personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.</p>
+      <ul aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>vercel</li><li>Inngest</li></ul>
+      <details><summary>Project details</summary><p>Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://jebicksonport1.vercel.app/">Live project</a><a class="cw-action" href="https://github.com/jebickson/jebicksontemplate1">Source code</a></div>
+    </div></article><article class="cw-row" id="work-pixel-portfolio" aria-labelledby="title-pixel-portfolio">
+    <div class="cw-intro"><div class="cw-meta"><span>08</span> Web development</div>
+      <h3 id="title-pixel-portfolio">Jebpixel Portfolio</h3><div class="cw-preview"><img src="assets/jebiii.png" alt="Jebpixel Portfolio interface" loading="lazy" decoding="async"></div></div>
+    <div class="cw-info"><p>personal developer portfolio showcasing projects, technical skills, and professional experience through a modern, responsive web interface.</p>
+      <ul aria-label="Technologies"><li>Next.js</li><li>TypeScript</li><li>vercel</li><li>Inngest</li></ul>
+      <details><summary>Project details</summary><p>Jebickson Samuel Portfolio is a personal website designed to present software development projects, technical expertise, career interests, and professional achievements. It provides visitors with an overview of the developer's work, project demonstrations, GitHub repositories, and professional background through a clean and responsive user interface.</p></details>
+      <div class="cw-actions"><a class="cw-action" href="https://jebipixelportfolio.vercel.app/">Live project</a><a class="cw-action" href="https://github.com/jebickson/jebipixel">Source code</a></div>
+    </div></article>
+  </section><section class="pf-section" id="profile" aria-labelledby="pf-heading"><div class="pf-shell">
+    <div class="pf-layout"><div class="pf-intro">
+      <h2 class="pf-title" id="pf-heading">Developer<br><span>profile.</span></h2>
+      <p>I’m Jebickson Samuel, a developer working across web applications, real-time services, and cloud infrastructure. My projects bring together practical interfaces and the systems that power them, from stock market dashboards to event-driven sports commentary.</p>
+      <a class="pf-action" href="assets/resume.pdf" download="Jebickson-Samuel-Resume.pdf">Download résumé</a>
+    </div><div class="pf-index">
+      <details open><summary>Technical skills</summary><dl class="pf-tools"><div class="pf-tool-row"><dt>Interfaces</dt><dd>React · Next.js · TypeScript · JavaScript · Streamlit</dd></div><div class="pf-tool-row"><dt>Services</dt><dd>Node.js · Express · Python · FastAPI · REST APIs · WebSocket · Inngest</dd></div><div class="pf-tool-row"><dt>Data &amp; cloud</dt><dd>AWS Lambda · API Gateway · DynamoDB · MongoDB · PostgreSQL · SQL · Redis · Docker</dd></div><div class="pf-tool-row"><dt>Developer tools</dt><dd>Git · GitHub · VS Code · Postman · Vercel</dd></div></dl></details>
+      <details><summary>Education</summary><ul class="pf-records"><li><span>Master of Computer Applications (MCA–General)</span><small>SRM Institute of Science and Technology, Ramapuram</small></li><li><span>Bachelor of Science — Computer Science</span><small>St. Joseph’s College (Arts &amp; Science), Kovur</small></li></ul></details>
+      <details><summary>Certificates</summary><ul class="pf-records"><li><a href="assets/certificate.pdf">The Complete Full-Stack Web Development Bootcamp</a><small>Udemy</small></li><li><a href="assets/certificate1.jpeg">Microsoft Azure Essentials Professional Certificate</a><small>Microsoft and LinkedIn</small></li><li><a href="assets/certificate2.jpeg">Practical GitHub Actions</a><small>LinkedIn Learning</small></li></ul></details>
+      <details><summary>Working style</summary><p class="pf-soft">Problem Solving · Teamwork · Adaptability · Communication</p></details>
+    </div></div></div></section>
+    <footer class="pf-footer" id="contact" aria-labelledby="pf-contact-heading"><div class="pf-shell">
+      <div class="pf-contact"><h2 class="pf-title" id="pf-contact-heading">Get in <span>touch.</span></h2>
+      <a class="pf-email" href="mailto:jebisam12@gmail.com">jebisam12@gmail.com</a></div>
+      <div class="pf-footline"><span>Jebickson Samuel</span><nav aria-label="Professional profiles"><a href="https://github.com/jebickson">GitHub</a><a href="https://www.linkedin.com/in/jebicksonsamuel">LinkedIn</a></nav></div>
+    </div></footer>
+  </main>
+  <script src="navigation.js" defer></script>
+  <script src="hero-ui.js" defer></script>
+  <script src="robot-model.js" defer></script><script src="robot.js" defer></script><script src="work-ui.js" defer></script>
+</body></html>

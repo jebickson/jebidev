@@ -1,0 +1,20 @@
+.arrival-sequence {position:relative;isolation:isolate;}
+.robot-scene {position:relative;height:min(720px,80svh);background:#09090e;overflow:hidden;}
+.robot-display {position:absolute;inset:0;background:url("assets/robot-poster.webp") center/contain no-repeat;}
+.robot-display canvas {width:100%;height:100%;display:block;}
+.robot-display[data-rendered] {background-image:none;}
+.robot-light {position:absolute;inset:0;background:radial-gradient(ellipse at 45% 58%,#282039a8 0,transparent 50%),linear-gradient(135deg,#0d0e15,#111019 55%,#09090d);}
+.robot-scene::before,.robot-scene::after {content:"";position:absolute;z-index:1;top:9%;bottom:11%;width:9px;border:solid #8691a438;pointer-events:none;}
+.robot-scene::before {left:6%;border-width:1px 0 1px 1px}
+.robot-scene::after {right:6%;border-width:1px 1px 1px 0}
+.robot-caption {position:absolute;z-index:2;bottom:3.2%;left:6%;right:6%;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#c9cad6;font: .82rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;}
+.robot-caption a {font:inherit;color:#eeeef6;text-underline-offset:4px;padding:.5rem 0}
+#robot {position:absolute;bottom:16%;pointer-events:none}
+.arrival-sequence[data-live]::after {content:"";display:block;height:120svh}
+.arrival-sequence[data-live] .arrival-stage {position:sticky;top:min(var(--arr-header),calc(100svh - var(--arr-height)));overflow:hidden;background:#09090d}
+.arrival-sequence[data-live] .robot-scene {position:absolute;inset:auto 0 0;height:min(100%,calc(100svh - var(--arr-header)));opacity:var(--head-opacity,0);pointer-events:none;}
+.arrival-sequence[data-live] .chain-hero {opacity:var(--intro-opacity,1)}
+.arrival-sequence[data-live] .robot-scene[data-shown] .robot-caption a{pointer-events:auto}
+.arrival-sequence[data-live] #robot {top:calc(var(--arr-height) - var(--arr-header) + 10svh);bottom:auto;scroll-margin-top:0}
+@media(max-width:600px){.robot-caption{font-size:.71rem;letter-spacing:.03em}.robot-caption a{font-size:.76rem}.robot-scene::before{left:4%}.robot-scene::after{right:4%}}
+@media(prefers-reduced-motion:reduce){.robot-scene{height:min(550px,75svh)}}
